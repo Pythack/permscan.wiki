@@ -8,7 +8,7 @@ This wiki explains what the different options do and how to use them. For an ins
   * [What is it used for ?](https://github.com/Pythack/permscan/wiki/Using-the-owner-option#what-is-it-used-for-)
   * [How to use it ?](https://github.com/Pythack/permscan/wiki/Using-the-owner-option#how-to-use-it-)
     * [Examples](https://github.com/Pythack/permscan/wiki/Using-the-owner-option#examples)
-* [Using the revert (r) flag] (https://github.com/Pythack/permscan/wiki/Using-the-revert-(r)-flag)
+* [Using the revert (r) flag](https://github.com/Pythack/permscan/wiki/Using-the-revert-(r)-flag)
   * [What is it used for ?](https://github.com/Pythack/permscan/wiki/Using-the-revert-(r)-flag#what-is-it-used-for-)
   * [How to use it ?](https://github.com/Pythack/permscan/wiki/Using-the-revert-(r)-flag#how-to-use-it-)
     * [Examples](https://github.com/Pythack/permscan/wiki/Using-the-revert-(r)-flag#examples)
