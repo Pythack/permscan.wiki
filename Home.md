@@ -1,1 +1,20 @@
-Welcome to the permscan wiki!
+# Welcome to the permscan wiki!
+
+## Summary
+
+* [Using the owner option](https://github.com/Pythack/permscan/wiki/Using-the-owner-option)
+  * [What is it used for ?](https://github.com/Pythack/permscan/wiki/Using-the-owner-option#what-is-it-used-for-)
+  * [How to use it ?](https://github.com/Pythack/permscan/wiki/Using-the-owner-option#how-to-use-it-)
+    * [Examples](https://github.com/Pythack/permscan/wiki/Using-the-owner-option#examples)
+* [Using the rwx options](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options)
+  * [The --user option](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#the---user-option)
+    * [What is it used for ?](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#what-is-it-used-for-)
+    * [How to use it ?](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#how-to-use-it-)
+  * [The --group option](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#the---group-option)
+    * [What is it used for ?](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#what-is-it-used-for--1)
+    * [How to use it ?](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#how-to-use-it--1)
+  * [The --other option](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#the---other-option)
+    * [What is it used for ?](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#what-is-it-used-for--2)
+    * [How to use it ?](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#how-to-use-it--2)
+  * [Examples](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#examples)
+  * [Why is there a `?` before rwx ?](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#why-is-there-a--before-rwx-)
