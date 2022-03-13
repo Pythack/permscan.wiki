@@ -1,5 +1,7 @@
 # Welcome to the permscan wiki!
 
+This wiki explains how the different flags works and how to use them. For an installation guide, you can see the [README](https://github.com/Pythack/permscan/blob/master/README.md)
+
 ## Summary
 
 * [Using the owner option](https://github.com/Pythack/permscan/wiki/Using-the-owner-option)
