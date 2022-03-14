@@ -2,7 +2,7 @@
 
 This wiki explains what the different arguments, options and flags do and how to use them. For an installation guide, you can see the [README](https://github.com/Pythack/permscan/blob/master/README.md).
 
-## Summary
+## Contents
 
 * [Using the invert (i) flag](https://github.com/Pythack/permscan/wiki/Using-the-invert-(i)-flag)
   * [What is it used for ?](https://github.com/Pythack/permscan/wiki/Using-the-invert-(i)-flag#what-is-it-used-for-)
