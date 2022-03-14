@@ -2,17 +2,17 @@
 The owner option allows you to filter your files based on the owner of the file. 
 # How to use it ?
 The syntax is as follows:
-```bash
+```console
 permscan --owner user[:group]
 ```
 ## Examples
 Here are some examples:
-```bash
+```console
 permscan --owner root
 ```
-```bash
+```console
 permscan --owner root:root
 ```
-```bash
+```console
 permscan --owner ubuntu:root
 ```
