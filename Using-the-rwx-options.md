@@ -22,6 +22,8 @@ The syntax is as follows:
 ```console
 permscan --other ?rwx
 ```
+# Wildcards `*`
+Thee ?rwx format supports wildcards `*` just place one in your expression and it might be any of the `rwx-` charcaters. 
 # Examples
 Here are some examples:
 ```console
@@ -31,7 +33,7 @@ permscan --user ?rwx
 permscan --group ?r-x
 ```
 ```console
-permscan --other ?--x
+permscan --other ?-*x
 ```
 # Why is there a `?` before rwx ?
 We require a `?` before the rwx format because if you enter a rwx format like this one: `--x` or this one :`-wx` (one that starts with a `-`) the input might be detected as a command flag or option
