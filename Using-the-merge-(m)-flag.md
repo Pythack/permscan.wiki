@@ -8,11 +8,11 @@ permscan [OPTIONS] -m
 ## Examples
 Here are some examples:
 ```console
-permscan --owner root --user ?r** -m
+permscan --owner root --user @r?? -m
 ```
 ```console
-permscan --user ?r-x --group ?r-* -m
+permscan --user ?r-x --group @r-? -m
 ```
 ```console
-permscan --owner root --group ?r-x -m
+permscan --owner root --group @r-x -m
 ```
