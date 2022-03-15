@@ -1,5 +1,5 @@
 # What is it used for ?
-If the all (a) flag is present, `permscan` will not ignore entries starting with `.`. 
+If the all (a) flag is present, `permscan` parse hidden files as well.
 # How to use it ?
 The syntax is as follows:
 ```console
