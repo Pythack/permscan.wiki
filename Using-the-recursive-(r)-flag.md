@@ -11,8 +11,8 @@ Here are some examples:
 permscan --owner root -r
 ```
 ```console
-permscan --user ?r-x -r
+permscan --user @r-x -r
 ```
 ```console
-permscan --group ?--x -r
+permscan --group @--x -r
 ```
