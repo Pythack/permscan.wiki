@@ -4,6 +4,10 @@ This wiki explains what the different arguments, options and flags do and how to
 
 ## Contents
 
+* [Using the all (a) flag](https://github.com/Pythack/permscan/wiki/Using-the-all-(a)-flag)
+  * [What is it used for ?](https://github.com/Pythack/permscan/wiki/Using-the-all-(a)-flag#what-is-it-used-for-)
+  * [How to use it ?](https://github.com/Pythack/permscan/wiki/Using-the-all-(a)-flag#how-to-use-it-)
+    * [Examples](https://github.com/Pythack/permscan/wiki/Using-the-all-(a)-flag#examples)
 * [Using the invert (i) flag](https://github.com/Pythack/permscan/wiki/Using-the-invert-(i)-flag)
   * [What is it used for ?](https://github.com/Pythack/permscan/wiki/Using-the-invert-(i)-flag#what-is-it-used-for-)
   * [How to use it ?](https://github.com/Pythack/permscan/wiki/Using-the-invert-(i)-flag#how-to-use-it-)
