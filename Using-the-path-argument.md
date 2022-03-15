@@ -11,7 +11,7 @@ Here are some examples:
 permscan --owner root /bin
 ```
 ```console
-permscan --user ?rw* --group ?r-* /home/jack
+permscan --user @rw? --group @r-? /home/jack
 ```
 ```console
 permscan --other ?--- -i /root
