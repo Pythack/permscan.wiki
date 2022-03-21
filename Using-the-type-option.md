@@ -11,7 +11,7 @@ permscan --type type-id
 
 ## List of types:
 
-Type | Type ID
+Type | type-id
 --- | ---
 regular file | -
 directory | d
