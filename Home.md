@@ -38,6 +38,6 @@ This wiki explains what the different arguments, options and flags do and how to
   * [The --other option](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#the---other-option)
     * [What is it used for ?](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#what-is-it-used-for--2)
     * [How to use it ?](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#how-to-use-it--2)
-  * [Wildcards `*`](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#wildcards-)
+  * [Wildcards `?`](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#wildcards-)
   * [Examples](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#examples)
-  * [Why is there a `?` before rwx ?](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#why-is-there-a--before-rwx-)
+  * [Why is there a `@` before rwx ?](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#why-is-there-a--before-rwx-)
