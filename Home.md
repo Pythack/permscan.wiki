@@ -41,3 +41,8 @@ This wiki explains what the different arguments, options and flags do and how to
   * [Wildcards `?`](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#wildcards-)
   * [Examples](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#examples)
   * [Why is there a `@` before rwx ?](https://github.com/Pythack/permscan/wiki/Using-the-rwx-options#why-is-there-a--before-rwx-)
+* [Using the type option](https://github.com/Pythack/permscan/wiki/Using-the-type-option)
+  * [What is it used for ?](https://github.com/Pythack/permscan/wiki/Using-the-type-option#what-is-it-used-for-)
+  * [How to use it ?](https://github.com/Pythack/permscan/wiki/Using-the-type-option#how-to-use-it-)
+    * [List of types](https://github.com/Pythack/permscan/wiki/Using-the-type-option#list-of-types)
+    * [Examples](https://github.com/Pythack/permscan/wiki/Using-the-type-option#examples)
