@@ -9,7 +9,7 @@ The syntax is as follows:
 permscan --type type-id
 ```
 
-## List of types:
+## List of types
 
 Type | `type-id`
 --- | ---
