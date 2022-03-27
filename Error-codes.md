@@ -1,5 +1,6 @@
-## Error codes table
+## You can print error codes by using the [exit-info](https://github.com/Pythack/permscan/wiki/Using-the-exit-info-(e,-exit-info)-flag) flag
 
+## Error codes table
 | Code | Error |
 |:----------------------------------------------------|:----------------------------------------------------|
 |2                                                    | path does not exists|
