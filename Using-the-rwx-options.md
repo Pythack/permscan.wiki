@@ -23,7 +23,7 @@ The syntax is as follows:
 permscan --other @rwx
 ```
 # Wildcards `?`
-Thee @rwx format supports wildcards `?` just place one in your expression and it might be any of the `rwx-` charcaters. 
+The @rwx format supports wildcards `?` just place one in your expression and it might be any of the `rwx-` charcaters. 
 # Examples
 Here are some examples:
 ```console
