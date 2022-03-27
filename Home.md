@@ -4,6 +4,9 @@ This wiki explains what the different arguments, options and flags do and how to
 
 ## Contents
 
+* [Use the update (u, update) flag](https://github.com/Pythack/permscan/wiki/Use-the-update-(u,-update)-flag)
+  * [What is it used for ?](https://github.com/Pythack/permscan/wiki/Use-the-update-(u,-update)-flag#what-is-it-used-for-)
+  * [How to use it ?](https://github.com/Pythack/permscan/wiki/Use-the-update-(u,-update)-flag#how-to-use-it-)
 * [Using the all (a) flag](https://github.com/Pythack/permscan/wiki/Using-the-all-(a)-flag)
   * [What is it used for ?](https://github.com/Pythack/permscan/wiki/Using-the-all-(a)-flag#what-is-it-used-for-)
   * [How to use it ?](https://github.com/Pythack/permscan/wiki/Using-the-all-(a)-flag#how-to-use-it-)
