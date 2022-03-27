@@ -7,6 +7,8 @@
 |60    | update - connection timed out|
 |-1    | unknown error|
 
+## When does those errors occurs and what to do
+
 #### path does not exists
 This error occurs when the path argument you entered doesn't exists on your filesystem.
 
