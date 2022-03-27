@@ -1,6 +1,25 @@
-Code | Error
---- | ---
-Path does not exists | 2
-Update - illegal version argument | 22
-Update - connection timed out | 60
-Unknown error | -1
+## Error codes table
+
+| Code | Error |
+|:-----|:------|
+|2     | path does not exists|
+|22    | update - illegal version argument|
+|60    | update - connection timed out|
+|-1    | unknown error|
+
+#### path does not exists
+This error occurs when the path argument you entered doesn't exists on your filesystem.
+
+#### update - illegal version argument
+When updating, you are asked to enter the version you need, along with a list of version. This error occurs when the version you've entered does not exists.
+
+#### update - connection timed out 
+This error occurs when the update function failed to connect to the github api. Some possible reasons are : 
+* You aren't connected to the internet
+* The github api is down
+* A broken release
+
+If the reason isn't any of the above, you can [send us a bug report](<https://github.com/Pythack/permscan/issues/new?assignees=&labels=&template=bug_report.md&title=>)
+
+#### unknown error 
+When an unknown error occurs, don't hesitate to [send us a bug report](<https://github.com/Pythack/permscan/issues/new?assignees=&labels=&template=bug_report.md&title=>)
