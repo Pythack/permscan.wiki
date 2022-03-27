@@ -1,11 +1,11 @@
 ## Error codes table
 
 | Code | Error |
-|:-----|:------|
-|2     | path does not exists|
-|22    | update - illegal version argument|
-|60    | update - connection timed out|
-|-1    | unknown error|
+|:----------------------------------------------------|:----------------------------------------------------|
+|2                                                    | path does not exists|
+|22                                                   | update - illegal version argument|
+|60                                                   | update - connection timed out|
+|-1                                                   | unknown error|
 
 ## When does those errors occurs and what to do
 
