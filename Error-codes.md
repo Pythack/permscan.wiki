@@ -7,6 +7,7 @@
 |22                                                   | update - illegal version argument|
 |60                                                   | update - connection timed out|
 |-1                                                   | unknown error|
+|3                                                    | failed to get files|
 
 ## When does those errors occurs and what to do
 
@@ -23,6 +24,9 @@ This error occurs when the update function failed to connect to the github api. 
 * A broken release
 
 If the reason isn't any of the above, you can [send us a bug report](<https://github.com/Pythack/permscan/issues/new?assignees=&labels=&template=bug_report.md&title=>)
+
+#### failed to get files
+This error occurs when permscan fail to get files using ls. It usually occurs if ls is not installed (has been deleted since it is preinstalled on macos and linux)
 
 #### unknown error 
 When an unknown error occurs, don't hesitate to [send us a bug report](<https://github.com/Pythack/permscan/issues/new?assignees=&labels=&template=bug_report.md&title=>)
