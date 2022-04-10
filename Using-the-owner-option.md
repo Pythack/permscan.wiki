@@ -10,9 +10,3 @@ Here are some examples:
 ```console
 permscan --owner root
 ```
-```console
-permscan --owner root:root
-```
-```console
-permscan --owner ubuntu:root
-```
