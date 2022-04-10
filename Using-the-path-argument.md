@@ -5,14 +5,4 @@ The syntax is as follows:
 ```console
 permscan [OPTIONS] <path>
 ```
-## Examples
-Here are some examples:
-```console
-permscan --owner root /bin
-```
-```console
-permscan --user @rw? --group @r-? /home/jack
-```
-```console
-permscan --other ?--- -i /root
-```
+
