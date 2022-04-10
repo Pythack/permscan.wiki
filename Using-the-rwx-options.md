@@ -35,5 +35,3 @@ permscan --group @r-x
 ```console
 permscan --other @-?x
 ```
-# Why is there a `@` before rwx ?
-We require a `@` before the rwx format because if you enter a rwx format like this one: `--x` or this one :`-wx` (one that starts with a `-`) the input might be detected as a command flag or option
