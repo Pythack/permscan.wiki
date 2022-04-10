@@ -5,14 +5,3 @@ The syntax is as follows:
 ```console
 permscan [OPTIONS] -m
 ```
-## Examples
-Here are some examples:
-```console
-permscan --owner root --user @r?? -m
-```
-```console
-permscan --user ?r-x --group @r-? -m
-```
-```console
-permscan --owner root --group @r-x -m
-```
