@@ -21,15 +21,3 @@ named pipe file / pipe file | p
 symbolic link file | l
 socket file | s
 
-## Examples
-
-Here are some examples:
-```console
-permscan --owner root --type -
-```
-```console
-permscan --user @r-- --type d
-```
-```console
-permscan -mi --group @rwx --type s
-```
